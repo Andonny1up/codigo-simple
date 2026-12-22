@@ -1,0 +1,48 @@
+# CodigoSimple.dev
+
+> Estudio de desarrollo web y software a medida con base en Bolivia y atención a clientes remotos. Diseñamos páginas web comerciales rápidas, catálogos digitales y sistemas web a medida orientados a atraer clientes desde redes sociales y Google directo a WhatsApp.
+
+- Sitio oficial: https://codigosimple.dev/
+- WhatsApp comercial: +591 60201706 (https://wa.me/59160201706)
+- Cobertura: Toda Bolivia y clientes remotos internacionales
+- Perfil técnico del fundador: https://andoni.codigosimple.dev/
+
+## Servicios Principales
+
+1. **Páginas Web Comerciales y Catálogos**
+   Sitios rápidos adaptados a celular y PC, catálogo de productos o servicios, mapa de ubicación y botón directo a WhatsApp. Ideal para negocios que buscan presencia digital inmediata y profesional.
+
+2. **Sistemas Web a Medida**
+   Desarrollo Full Stack de plataformas administrativas, paneles de control, integraciones de pagos (incluyendo pagos QR bancarios) y automatizaciones adaptadas al flujo operativo de cada empresa.
+
+3. **Publicación, Rendimiento y Soporte**
+   Despliegue profesional con certificado SSL, optimización de velocidad de carga, SEO técnico y acompañamiento continuo.
+
+## Algunos de Nuestros Trabajos
+
+- **DeibyBarber.com** (https://deibybarber.com/): Sitio web comercial de alto impacto visual con gestión autónoma de contenidos para el negocio.
+- **AnunciosBo.com** (https://anunciosbo.com/): Portal web de anuncios clasificados enfocado en Bolivia, con publicación y búsqueda ágil desde celular y PC.
+- **Simple Inventory** (https://inventory.codigosimple.dev/): Plataforma SaaS multi-empresa para control de inventarios, Kardex con costo promedio ponderado, proveedores, lotes y control de roles.
+- **Simple English** (https://english.codigosimple.dev/): Plataforma interactiva de aprendizaje de inglés con historias en audio niveles A1 a B1 y seguimiento de progreso.
+
+## Productos Propios en Producción
+
+- **Simple Inventory**: https://inventory.codigosimple.dev/
+- **Simple English**: https://english.codigosimple.dev/
+
+## Proceso de Trabajo
+
+1. **Diagnóstico y propuesta**: Conversación directa por WhatsApp para definir alcance, diseño y tiempos exactos.
+2. **Desarrollo ágil**: Construcción enfocada en velocidad de carga, diseño limpio y experiencia móvil.
+3. **Revisión y lanzamiento**: Validación en vivo junto al cliente y publicación lista para recibir consultas.
+
+## Preguntas Frecuentes
+
+- **Tiempos de entrega**: Sitios comerciales y catálogos en pocos días; sistemas a medida según cronograma acordado por etapas.
+- **Pagos**: Transferencia QR bancaria en Bolivia o pagos internacionales; anticipo del 50% al iniciar y saldo al entregar funcionando.
+- **Hosting y dominio**: Opciones con alojamiento profesional incluido o conexión sobre dominio propio `.com` / `.bo` con SSL.
+- **Evolución y soporte**: Soporte continuo y cotización de mejoras o nuevas funciones conforme el negocio crece.
+
+## Cotizaciones
+
+No publicamos tarifas fijas ni planes genéricos; cada proyecto se cotiza a medida según objetivos y alcance directamente por WhatsApp: https://wa.me/59160201706
